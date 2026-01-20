@@ -1,0 +1,191 @@
+/* Override AntD default layout background */
+.app-layout {
+  min-height: 100vh;
+  background: transparent !important;
+}
+
+.app-header {
+  background: rgba(15, 23, 42, 0.3) !important;
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border-bottom: 1px solid var(--glass-border);
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  padding: 0 24px;
+}
+
+.app-header-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+  height: 100%;
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.logo-icon {
+  font-size: 24px;
+  background: linear-gradient(135deg, var(--accent-cyan), var(--accent-secondary));
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.app-title {
+  margin: 0 !important;
+  font-size: 20px;
+  font-weight: 700;
+  letter-spacing: -0.5px;
+  background: linear-gradient(to right, #fff, #94a3b8);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+
+.app-content {
+  padding: 32px 24px;
+}
+
+.app-content-inner {
+  max-width: 1200px;
+  margin: 0 auto;
+}
+
+/* Glassmorphism Card Style */
+.glass-card {
+  background: var(--glass-bg) !important;
+  backdrop-filter: blur(16px) !important;
+  -webkit-backdrop-filter: blur(16px) !important;
+  border: 1px solid var(--glass-border) !important;
+  border-radius: 24px !important;
+  overflow: hidden;
+}
+
+/* Ant Design Overrides for Dark/Glass Theme */
+.ant-card-head {
+  border-bottom: 1px solid var(--glass-border) !important;
+  color: var(--text-primary) !important;
+}
+
+.ant-card-head-title {
+  font-size: 18px;
+  font-weight: 600;
+}
+
+.ant-tabs-nav::before {
+  border-bottom: 1px solid var(--glass-border) !important;
+}
+
+.ant-tabs-tab {
+  color: var(--text-secondary) !important;
+  font-size: 16px;
+}
+
+.ant-tabs-tab-active .ant-tabs-tab-btn {
+  color: var(--text-primary) !important;
+  text-shadow: 0 0 10px rgba(99, 102, 241, 0.5);
+}
+
+.ant-input, 
+.ant-input-affix-wrapper,
+.ant-btn {
+  border-radius: 12px !important;
+}
+
+.ant-input {
+  background: rgba(15, 23, 42, 0.6) !important;
+  border-color: var(--glass-border) !important;
+  color: white !important;
+}
+
+.ant-input::placeholder {
+  color: rgba(255, 255, 255, 0.3) !important;
+}
+
+.ant-btn-primary {
+  background: linear-gradient(135deg, var(--accent-primary), var(--accent-secondary)) !important;
+  border: none !important;
+  box-shadow: 0 4px 14px 0 rgba(99, 102, 241, 0.39) !important;
+  font-weight: 600;
+}
+
+.ant-btn-primary:hover {
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.23) !important;
+  transform: translateY(-1px);
+}
+
+.ant-descriptions-item-label {
+  color: var(--text-secondary) !important;
+}
+
+.ant-descriptions-item-content {
+  color: var(--text-primary) !important;
+}
+
+/* Layout */
+.app-main-layout {
+  display: grid;
+  grid-template-columns: 2fr 1fr;
+  gap: 24px;
+  align-items: start;
+}
+
+@media (max-width: 960px) {
+  .app-main-layout {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* Operation List Styling */
+.operation-item {
+  padding: 12px;
+  margin-bottom: 12px;
+  background: rgba(255, 255, 255, 0.03);
+  border-radius: 12px;
+  border: 1px solid transparent;
+  transition: all 0.3s ease;
+}
+
+.operation-item:hover {
+  background: rgba(255, 255, 255, 0.06);
+  border-color: rgba(255, 255, 255, 0.1);
+  transform: translateX(4px);
+}
+
+.operation-header {
+  display: flex;
+  justify-content: space-between;
+  margin-bottom: 4px;
+}
+
+.operation-type {
+  font-weight: 600;
+  font-size: 14px;
+}
+
+.operation-did {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 12px;
+  color: var(--text-secondary);
+  word-break: break-all;
+}
+
+.status-success {
+  color: #10b981;
+}
+
+.status-error {
+  color: #ef4444;
+}
+
+.app-footer {
+  text-align: center;
+  padding: 24px;
+  color: var(--text-secondary);
+  background: transparent;
+}
